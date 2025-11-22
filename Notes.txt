@@ -1,0 +1,18 @@
+Create Web API: dotnet new webapi -n InventoryService
+Create Console APp: dotnet new console -n OrderService
+Run Program: dotnet run
+
+// -----------------------------------------------------------------------------
+🧩 What Is Microservice Architecture?
+
+Microservice architecture (or simply microservices) is a way of building software systems where an application is divided into a set of small, independent services.
+
+Each service focuses on a specific business capability and runs as a separate process — for example:
+
+    Authentication Service
+    Inventory Service
+    Payment Service
+    Notification Service
+
+These services communicate with each other — usually through HTTP APIs or message queues — to form a complete application.
+

@@ -1,3 +1,0 @@
-Create Web API: dotnet new webapi -n InventoryService
-Create Console APp: dotnet new console -n OrderService
-Run Program: dotnet run
